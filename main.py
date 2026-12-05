@@ -4,11 +4,10 @@ import json
 
 @functions_framework.http
 def get_sales_summary(request):
-    #test ci-cd
     client = bigquery.Client()
     project_id = client.project
     
-    # Odpytanie warstwy Gold
+    # Odpytanie warstwy Gold  - test ci-cd
     query = f"SELECT * FROM `{project_id}.gold.sales_summary`"
     
     try:

@@ -1,0 +1,17 @@
+steps:
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: 'gcloud'
+    args:
+      - 'run'
+      - 'deploy'
+      - 'sales-api'
+      - '--source'
+      - '.'
+      - '--region'
+      - 'europe-central2'
+      - '--allow-unauthenticated'
+      - '--project'
+      - 'project-bc7217f3-6c07-4f36-818'
+
+options:
+  logging: CLOUD_LOGGING_ONLY

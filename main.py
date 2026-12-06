@@ -5,7 +5,7 @@ from google.cloud import bigquery
 
 app = Flask(__name__)
 
-
+# test cicd 01
 @app.route("/", methods=["GET"])
 def get_sales_summary():
     client = bigquery.Client()
